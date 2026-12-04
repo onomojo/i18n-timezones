@@ -4,7 +4,7 @@ PATH
     i18n-timezones (2.2.0)
       activesupport (>= 7.0, < 9)
       i18n (>= 1.0, < 3)
-      i18n-timezones-data (~> 1.0)
+      i18n-timezones-data (~> 1.1)
       railties (>= 7.0, < 9)
 
 GEM
@@ -54,7 +54,7 @@ GEM
       concurrent-ruby (~> 1.0)
     i18n-spec (0.6.0)
       iso
-    i18n-timezones-data (1.0.0)
+    i18n-timezones-data (1.1.0)
     io-console (0.8.2)
     irb (1.17.0)
       pp (>= 0.6.0)
@@ -81,7 +81,7 @@ GEM
       date
       stringio
     racc (1.8.1)
-    rack (3.2.5)
+    rack (3.2.9)
     rack-session (2.1.1)
       base64 (>= 0.1.0)
       rack (>= 3.0.0)
